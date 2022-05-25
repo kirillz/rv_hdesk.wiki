@@ -1,4 +1,4 @@
-[Алгоритм работы с git](https://github.com/kirillz/rv_hdesk/wiki/%D0%90%D0%BB%D0%B3%D0%BE%D1%80%D0%B8%D1%82%D0%BC-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B-%D1%81-git)
+[Алгоритм работы с git](https://github.com/kirillz/rv_hdesk/wiki/%D0%90%D0%BB%D0%B3%D0%BE%D1%80%D0%B8%D1%82%D0%BC-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B-%D1%81-git)  
 [Laravel MVC](https://github.com/kirillz/rv_hdesk/wiki/Laravel-MVC)
 
 ***
