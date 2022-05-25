@@ -3,7 +3,7 @@
 
 ***
 
-Ресурсы в помощь!
+Статьи в помощь!
 
 [Лучшие практики в LARAVEL](https://github.com/alexeymezenin/laravel-best-practices/blob/master/russian.md)  
 [Принципы проектирования SOLID в php](https://www.youtube.com/watch?v=EaF1fHQIe0Y&list=PLoonZ8wII66jOXzIvQCtKosCstjGPL0lg)  
